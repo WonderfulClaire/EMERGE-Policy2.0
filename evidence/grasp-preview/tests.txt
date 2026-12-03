@@ -1,0 +1,35 @@
+test_calibration_skew (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_calibration_skew) ... ok
+test_camera_rotation (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_camera_rotation) ... ok
+test_camera_to_body_transform (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_camera_to_body_transform) ... ok
+test_center_and_finger_separation (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_center_and_finger_separation) ... ok
+test_depth_boundary (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_depth_boundary) ... ok
+test_exact_tolerance_is_visible (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_exact_tolerance_is_visible) ... ok
+test_invalid_camera_parameters (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_invalid_camera_parameters) ... ok
+test_invalid_depth_shape (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_invalid_depth_shape) ... ok
+test_invalid_dimensions (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_invalid_dimensions) ... ok
+test_near_plane_and_perspective_depth (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_near_plane_and_perspective_depth) ... ok
+test_nonfinite_projection_is_rejected (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_nonfinite_projection_is_rejected) ... ok
+test_occlusion (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_occlusion) ... ok
+test_opening_and_finger_length (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_opening_and_finger_length) ... ok
+test_out_of_view (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_out_of_view) ... ok
+test_partial_view (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_partial_view) ... ok
+test_target_rotation (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_target_rotation) ... ok
+test_tolerance (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_tolerance) ... ok
+test_unknown_depth (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_unknown_depth) ... ok
+test_visible_section_with_both_endpoints_outside (test_grasp_preview_geometry.GraspPreviewGeometryTest.test_visible_section_with_both_endpoints_outside) ... ok
+test_calibration_skew_roundtrip (test_grasp_preview_integration.GraspPreviewIntegrationTest.test_calibration_skew_roundtrip) ... ok
+test_historical_image_and_locate_pixels (test_grasp_preview_integration.GraspPreviewIntegrationTest.test_historical_image_and_locate_pixels) ... ok
+test_invalid_pose (test_grasp_preview_integration.GraspPreviewIntegrationTest.test_invalid_pose) ... ok
+test_refuses_depth_from_another_snapshot (test_grasp_preview_integration.GraspPreviewIntegrationTest.test_refuses_depth_from_another_snapshot) ... ok
+test_refuses_non_snapshot_and_no_depth (test_grasp_preview_integration.GraspPreviewIntegrationTest.test_refuses_non_snapshot_and_no_depth) ... ok
+test_refuses_paths_outside_the_conversation (test_grasp_preview_integration.GraspPreviewIntegrationTest.test_refuses_paths_outside_the_conversation) ... ok
+test_refuses_rgb_depth_size_mismatch (test_grasp_preview_integration.GraspPreviewIntegrationTest.test_refuses_rgb_depth_size_mismatch) ... ok
+test_refuses_symlinked_depth_and_output (test_grasp_preview_integration.GraspPreviewIntegrationTest.test_refuses_symlinked_depth_and_output) ... ok
+test_registered_agent_tool_writes_new_png (test_grasp_preview_integration.GraspPreviewIntegrationTest.test_registered_agent_tool_writes_new_png) ... ok
+test_scaled_quaternion_preserves_projection (test_grasp_preview_integration.GraspPreviewIntegrationTest.test_scaled_quaternion_preserves_projection) ... ok
+test_preview_feedback (test_grasp_preview_workflow.GraspPreviewWorkflowTest.test_preview_feedback) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.325s
+
+OK

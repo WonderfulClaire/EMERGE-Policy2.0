@@ -1,0 +1,274 @@
+{
+  "scene": "procedural synthetic RGB-D; not a real-camera capture",
+  "policy": "scripted model; actual RobotAgent loop and tools",
+  "image": "robot/left/obs/1/head.jpg",
+  "depth": "robot/left/obs/1/head_depth.npz",
+  "tool_order": [
+    "read_observation",
+    "grasp_preview",
+    "locate_pixels",
+    "grasp_preview",
+    "finish"
+  ],
+  "initial_pose": [
+    0.0012,
+    0.02,
+    0.2,
+    0.8660254037844386,
+    0,
+    0.5,
+    0
+  ],
+  "corrected_pose": [
+    0.0009839999914169138,
+    0.016399999856948868,
+    0.38000000715255733,
+    0.8660254037844386,
+    0,
+    0.5,
+    0
+  ],
+  "initial_preview": {
+    "camera": "head",
+    "segments": [
+      {
+        "part": "palm",
+        "visibility": "occluded",
+        "points": [
+          [
+            228.35490301066199,
+            168.43847607923044
+          ],
+          [
+            226.32966875164666,
+            134.68457176230862
+          ]
+        ]
+      },
+      {
+        "part": "finger",
+        "visibility": "occluded",
+        "points": [
+          [
+            228.35490301066199,
+            168.43847607923044
+          ],
+          [
+            240.96,
+            168
+          ]
+        ]
+      },
+      {
+        "part": "finger",
+        "visibility": "occluded",
+        "points": [
+          [
+            226.32966875164666,
+            134.68457176230862
+          ],
+          [
+            239.04,
+            136
+          ]
+        ]
+      },
+      {
+        "part": "approach",
+        "visibility": "occluded",
+        "points": [
+          [
+            220.47844540168444,
+            151.32375351185976
+          ],
+          [
+            227.3422858811543,
+            151.56152392076953
+          ]
+        ]
+      },
+      {
+        "part": "approach",
+        "visibility": "occluded",
+        "points": [
+          [
+            225.5526901213854,
+            155.3203648803074
+          ],
+          [
+            227.3422858811543,
+            151.56152392076953
+          ]
+        ]
+      },
+      {
+        "part": "approach",
+        "visibility": "occluded",
+        "points": [
+          [
+            225.0932350369065,
+            147.66278013899222
+          ],
+          [
+            227.3422858811543,
+            151.56152392076953
+          ]
+        ]
+      },
+      {
+        "part": "z_axis",
+        "visibility": "occluded",
+        "points": [
+          [
+            227.3422858811543,
+            151.56152392076953
+          ],
+          [
+            238.27692512545647,
+            151.42586269727755
+          ]
+        ]
+      }
+    ],
+    "center": {
+      "pixel": [
+        240,
+        152
+      ],
+      "camera_depth": 1,
+      "observed_depth": 0.8199999928474426,
+      "depth_delta": 0.18000000715255737,
+      "visibility": "occluded"
+    },
+    "preview_image": "images/grasp_workflow/20261203-071712-d38eb0e2.png",
+    "legend": {
+      "visible": "cyan",
+      "occluded": "orange",
+      "unknown": "#a0a0a0"
+    }
+  },
+  "corrected_preview": {
+    "camera": "head",
+    "segments": [
+      {
+        "part": "palm",
+        "visibility": "visible",
+        "points": [
+          [
+            225.62571999833406,
+            172.2910510904193
+          ],
+          [
+            223.12584521543562,
+            130.6264713754456
+          ]
+        ]
+      },
+      {
+        "part": "finger",
+        "visibility": "visible",
+        "points": [
+          [
+            225.62571999833406,
+            172.2910510904193
+          ],
+          [
+            241.1707317175289,
+            171.5121952921489
+          ]
+        ]
+      },
+      {
+        "part": "finger",
+        "visibility": "visible",
+        "points": [
+          [
+            223.12584521543562,
+            130.6264713754456
+          ],
+          [
+            238.82926828247105,
+            132.4878047078511
+          ]
+        ]
+      },
+      {
+        "part": "approach",
+        "visibility": "visible",
+        "points": [
+          [
+            215.74312638738965,
+            151.15971724940366
+          ],
+          [
+            224.37578260688485,
+            151.45876123293246
+          ]
+        ]
+      },
+      {
+        "part": "approach",
+        "visibility": "visible",
+        "points": [
+          [
+            222.13205798146592,
+            156.1065144764098
+          ],
+          [
+            224.37578260688485,
+            151.45876123293246
+          ]
+        ]
+      },
+      {
+        "part": "approach",
+        "visibility": "visible",
+        "points": [
+          [
+            221.56381954271396,
+            146.6358738305437
+          ],
+          [
+            224.37578260688485,
+            151.45876123293246
+          ]
+        ]
+      },
+      {
+        "part": "z_axis",
+        "visibility": "visible",
+        "points": [
+          [
+            224.37578260688485,
+            151.45876123293246
+          ],
+          [
+            237.86505574206302,
+            151.28862572612266
+          ]
+        ]
+      }
+    ],
+    "center": {
+      "pixel": [
+        240,
+        152
+      ],
+      "camera_depth": 0.8199999928474426,
+      "observed_depth": 0.8199999928474426,
+      "depth_delta": 0,
+      "visibility": "visible"
+    },
+    "preview_image": "images/grasp_workflow/20261203-071712-2efe1f35.png",
+    "legend": {
+      "visible": "cyan",
+      "occluded": "orange",
+      "unknown": "#a0a0a0"
+    }
+  },
+  "source_rgb_depth_action_unchanged": true,
+  "outcome": {
+    "name": "success",
+    "reason": "The revised centre projects to the measured surface."
+  }
+}
